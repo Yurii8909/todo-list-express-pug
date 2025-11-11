@@ -1,0 +1,10 @@
+extends layout
+
+block content
+  h1 Список справ
+  ul
+    each task in tasks
+      if task.completed
+        li(class="completed") #{task.id}. #{task.title} (Виконано)
+      else
+        li #{task.id}. #{task.title}
